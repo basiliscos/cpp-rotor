@@ -68,14 +68,15 @@ void supervisor_asio_t::do_start_timer(const pt::time_duration &interval, timer_
 
 void supervisor_asio_t::do_cancel_timer(request_id_t timer_id) noexcept {
     auto &timer = timers_map.at(timer_id);
-    boost::system::error_code ec;
-    timer->cancel(ec);
+    try {
+        timer->cancel();
+    } catch (const boost::system::system_error &) {
+        // ignore the possible error, caused the case when timer is not cancelleable
+    }
 
     auto &actor_ptr = timer->handler->owner;
     actor_ptr->access<to::on_timer_trigger, request_id_t, bool>(timer_id, true);
     timers_map.erase(timer_id);
-    // ignore the possible error, caused the case when timer is not cancelleable
-    // if (ec) { ... }
 }
 
 void supervisor_asio_t::enqueue(rotor::message_ptr_t message) noexcept {

@@ -1,3 +1,7 @@
 @PACKAGE_INIT@
 
-include(${CMAKE_CURRENT_LIST_DIR}/rotor-targets.cmake)
+include(CMakeFindDependencyMacro)
+find_dependency(Boost COMPONENTS date_time system regex)
+find_dependency(Threads)
+
+include("${CMAKE_CURRENT_LIST_DIR}/rotor-@type@-targets.cmake")
