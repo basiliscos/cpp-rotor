@@ -75,6 +75,15 @@ designed and should be considered first.
 
 ## Changelog
 
+### 0.42 (xx-xxx-2026)
+ - [bugfix] add compatibility with boost 1.87+ (still compatible with
+            previous boost versions) (thanks to @x-labb)
+ - [bugfix] drop `_WIN32_WINNT=0x600`, which should be defined
+            externally  (thanks to @x-labb)
+ - [bugfix] fix `rotor-config.cmake` for boost/thread versions
+           (thanks to @x-labb)
+ - [bugfix] drop redundant ROTOR_API from inline function
+
 ### 0.41 (18-May-2026)
  - [bugfix] avoid race in `registry` plugin during shutdown
  - [bugfix] avoid race in `link_client` plugin during shutdown
