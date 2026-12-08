@@ -83,6 +83,7 @@ designed and should be considered first.
  - [bugfix] fix `rotor-config.cmake` for boost/thread versions
            (thanks to @x-labb)
  - [bugfix] drop redundant ROTOR_API from inline function
+ - [bugfix] use more correct thread-unsafety build flag
 
 ### 0.41 (18-May-2026)
  - [bugfix] avoid race in `registry` plugin during shutdown
