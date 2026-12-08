@@ -36,7 +36,6 @@ if (ROTOR_BUILD_ASIO)
     if (WIN32)
         add_compile_definitions(
             _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING
-            _WIN32_WINNT=0x600
         )
     endif()
 

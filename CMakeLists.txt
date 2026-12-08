@@ -191,7 +191,6 @@ if (ROTOR_BUILD_ASIO)
     if (WIN32)
         list(APPEND ROTOR_ASIO_PRIVATE_FLAGS
             _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING
-            _WIN32_WINNT=0x600
         )
     endif()
     target_compile_definitions(rotor_asio PRIVATE ${ROTOR_ASIO_PRIVATE_FLAGS})
