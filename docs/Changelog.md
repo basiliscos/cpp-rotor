@@ -12,7 +12,9 @@
  - [bugfix] fix `rotor-config.cmake` for boost/thread versions
            (thanks to @x-labb)
  - [bugfix, breaking] drop redundant ROTOR_API from inline function
- - [bugfix] use more correct thread-unsafety build flag
+ - [bugfix] use more correct thread-unsafety build flag:
+            `ROTOR_BUILD_THREAD_UNSAFE` is now also the C++ macro
+            (was `ROTOR_REFCOUNT_THREADUNSAFE`)
 
 ### 0.41 (18-May-2026)
  - [bugfix] avoid race in `registry` plugin during shutdown
