@@ -8,10 +8,10 @@
  - [bugfix] add compatibility with boost 1.87+ (still compatible with
             previous boost versions) (thanks to @x-labb)
  - [bugfix] drop `_WIN32_WINNT=0x600`, which should be defined
-            externally  (thanks to @x-labb)
+            externally, fixes ODR mismatch and crashes (thanks to @x-labb)
  - [bugfix] fix `rotor-config.cmake` for boost/thread versions
            (thanks to @x-labb)
- - [bugfix] drop redundant ROTOR_API from inline function
+ - [bugfix, breaking] drop redundant ROTOR_API from inline function
  - [bugfix] use more correct thread-unsafety build flag
 
 ### 0.41 (18-May-2026)
