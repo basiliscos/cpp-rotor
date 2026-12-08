@@ -79,7 +79,7 @@ target_include_directories(rotor
 target_link_libraries(rotor PUBLIC Boost::date_time Boost::system Boost::regex)
 
 if (ROTOR_BUILD_THREAD_UNSAFE)
-    target_compile_definitions(rotor PUBLIC "ROTOR_REFCOUNT_THREADUNSAFE")
+    target_compile_definitions(rotor PUBLIC "ROTOR_BUILD_THREAD_UNSAFE")
 endif()
 if (ROTOR_DEBUG_DELIVERY)
     list(APPEND ROTOR_PRIVATE_FLAGS ROTOR_DEBUG_DELIVERY)
