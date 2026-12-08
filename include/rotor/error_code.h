@@ -75,12 +75,12 @@ ROTOR_API const details::error_code_category &error_code_category();
 ROTOR_API const details::shutdown_code_category &shutdown_code_category();
 
 /** \brief makes `std::error_code` from rotor error code enumerations */
-ROTOR_API inline std::error_code make_error_code(const error_code_t e) {
+inline std::error_code make_error_code(const error_code_t e) {
     return {static_cast<int>(e), error_code_category()};
 }
 
 /** \brief makes `std::error_code` from rotor shutdown code enumerations */
-ROTOR_API inline std::error_code make_error_code(const shutdown_code_t e) {
+inline std::error_code make_error_code(const shutdown_code_t e) {
     return {static_cast<int>(e), shutdown_code_category()};
 }
 
