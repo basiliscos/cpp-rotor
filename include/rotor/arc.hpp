@@ -1,7 +1,7 @@
 #pragma once
 
 //
-// Copyright (c) 2019-2022 Ivan Baidakou (basiliscos) (the dot dmol at gmail dot com)
+// Copyright (c) 2019-2026 Ivan Baidakou (basiliscos) (the dot dmol at gmail dot com)
 //
 // Distributed under the MIT Software License
 //
@@ -12,7 +12,7 @@
 
 namespace rotor {
 
-#ifdef ROTOR_REFCOUNT_THREADUNSAFE
+#ifdef ROTOR_BUILD_THREAD_UNSAFE
 /** \brief thread-unsafe intrusive pointer policy */
 using counter_policy_t = boost::thread_unsafe_counter;
 #else

@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.17)
 
 cmake_policy(SET CMP0074 NEW)
 
-set(ROTOR_VERSION "0.41")
+set(ROTOR_VERSION "0.42")
 project (rotor LANGUAGES CXX VERSION ${ROTOR_VERSION})
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 set(CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH} "${CMAKE_CURRENT_SOURCE_DIR}/cmake/Modules/")
@@ -79,7 +79,7 @@ target_include_directories(rotor
 target_link_libraries(rotor PUBLIC Boost::date_time Boost::system Boost::regex)
 
 if (ROTOR_BUILD_THREAD_UNSAFE)
-    target_compile_definitions(rotor PUBLIC "ROTOR_REFCOUNT_THREADUNSAFE")
+    target_compile_definitions(rotor PUBLIC "ROTOR_BUILD_THREAD_UNSAFE")
 endif()
 if (ROTOR_DEBUG_DELIVERY)
     list(APPEND ROTOR_PRIVATE_FLAGS ROTOR_DEBUG_DELIVERY)
