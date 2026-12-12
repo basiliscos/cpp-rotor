@@ -4,7 +4,7 @@
 [reliable]: https://en.wikipedia.org/wiki/Reliability_(computer_networking) "reliable"
 [request-response]: https://en.wikipedia.org/wiki/Request%E2%80%93response
 
-### 0.42 (xx-xxx-2026)
+### 0.42 (12-Dec-2026)
  - [bugfix] add compatibility with boost 1.87+ (still compatible with
             previous boost versions) (thanks to @x-labb)
  - [bugfix] drop `_WIN32_WINNT=0x600`, which should be defined
